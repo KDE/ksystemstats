@@ -110,7 +110,7 @@ std::vector<NvidiaSmiProcess::GpuQueryResult> NvidiaSmiProcess::query()
             tLimitShDn = -std::atoi(line.mid(line.indexOf(':') + 1));
         }
         
-        if (line.startsWith("        GPU Target Temperature") && tLimitTemp) {
+        if (line.startsWith("        GPU Target Temperature") && tLimitTemp && !line.contains("N/A")) {
             // GPU Shutdown Temp = GPU Target Temperature + tLimitShDn
             data->maxTemperature = std::atoi(line.mid(line.indexOf(':') + 1)) + tLimitShDn;
         }
