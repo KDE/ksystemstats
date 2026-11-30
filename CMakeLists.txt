@@ -50,6 +50,10 @@ ecm_set_disabled_deprecation_versions(QT 5.15.2
     KF 6.32.0
 )
 
+if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0")
+    add_definitions(-DQT_NO_QPAIR)
+endif()
+
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED TRUE)

@@ -26,7 +26,7 @@ private:
 
     LinuxAllCpusObject *m_allCpus;
     QHash<int, LinuxCpuObject *> m_cpus;
-    QMultiHash<QPair<int, int>, LinuxCpuObject * const> m_cpusBySystemIds;
+    QMultiHash<std::pair<int, int>, LinuxCpuObject * const> m_cpusBySystemIds;
     LoadAverages *m_loadAverages;
 };
 
