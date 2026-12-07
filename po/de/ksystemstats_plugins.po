@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: ksystemstats_plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-06 00:46+0000\n"
-"PO-Revision-Date: 2026-09-13 01:40+0200\n"
+"PO-Revision-Date: 2026-12-04 17:01+0100\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: cpu/cpu.cpp:28 disks/disks.cpp:77 disks/disks.cpp:78 gpu/GpuDevice.cpp:22
 #: power/power.cpp:39
@@ -685,7 +685,7 @@ msgstr "Prozent Pufferspeicher"
 #, kde-format
 msgctxt "@title"
 msgid "Total Swap Memory"
-msgstr "Gesamter Auslagerungsspeicher (Swap)"
+msgstr "Gesamter Auslagerungsspeicher"
 
 #: memory/backend.cpp:91
 #, kde-format
