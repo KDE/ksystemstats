@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: ksystemstats_plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-07 14:19+0000\n"
-"PO-Revision-Date: 2026-09-13 01:40+0200\n"
+"PO-Revision-Date: 2026-12-04 17:01+0100\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: cpu/cpu.cpp:28 disks/disks.cpp:77 disks/disks.cpp:78 gpu/GpuDevice.cpp:22
 #: power/power.cpp:39
@@ -227,52 +227,44 @@ msgid "Number of physical CPUs installed in the system"
 msgstr "Anzahl im System installierter physischer CPUs"
 
 #: cpu/cpu.cpp:176
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Number of Cores"
+#, kde-format
 msgctxt "@title"
 msgid "Number of Logical Cores"
-msgstr "Anzahl der Kerne"
+msgstr "Anzahl der logischen Kerne"
 
 #: cpu/cpu.cpp:177
 #, kde-format
 msgctxt "@title, Short for 'Number of Logical Cores'"
 msgid "Logical Cores"
-msgstr ""
+msgstr "Logische Kerne"
 
 #: cpu/cpu.cpp:178
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Number of CPU cores across all physical CPUS"
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Number of logical CPU cores across all physical CPUs, counting each hardware "
 "thread"
-msgstr "Anzahl der Kerne über alle physischen CPUs"
+msgstr ""
+"Anzahl der logischen Kerne über alle physischen CPUs, gezählt wird jeder "
+"Hardware-Thread"
 
 #: cpu/cpu.cpp:180
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Number of Cores"
+#, kde-format
 msgctxt "@title"
 msgid "Number of Physical Cores"
-msgstr "Anzahl der Kerne"
+msgstr "Anzahl der physischen Kerne"
 
 #: cpu/cpu.cpp:181
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Physical Memory"
+#, kde-format
 msgctxt "@title, Short for 'Number of Physical Cores'"
 msgid "Physical Cores"
-msgstr "Physischer Arbeitsspeicher"
+msgstr "Physische Kerne"
 
 #: cpu/cpu.cpp:182
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Number of CPU cores across all physical CPUS"
+#, kde-format
 msgctxt "@info"
 msgid "Number of physical CPU cores across all physical CPUs"
-msgstr "Anzahl der Kerne über alle physischen CPUs"
+msgstr "Anzahl der physischen Kerne über alle physischen CPUs"
 
 #: cpu/cpuplugin.cpp:19
 #, kde-format
@@ -715,7 +707,7 @@ msgstr "Prozent Pufferspeicher"
 #, kde-format
 msgctxt "@title"
 msgid "Total Swap Memory"
-msgstr "Gesamter Auslagerungsspeicher (Swap)"
+msgstr "Gesamter Auslagerungsspeicher"
 
 #: memory/backend.cpp:91
 #, kde-format
