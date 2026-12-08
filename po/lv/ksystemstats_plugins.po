@@ -1,0 +1,1482 @@
+# Latvian translation for ksystemstats.
+# This file is distributed under the same license as the ksystemstats package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ksystemstats\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-07 14:19+0000\n"
+"PO-Revision-Date: 2026-12-02 21:46+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: cpu/cpu.cpp:28 disks/disks.cpp:77 disks/disks.cpp:78 gpu/GpuDevice.cpp:22
+#: power/power.cpp:39
+#, kde-format
+msgctxt "@title"
+msgid "Name"
+msgstr "Nosaukums"
+
+#: cpu/cpu.cpp:38
+#, kde-format
+msgctxt "@title"
+msgid "Total Usage"
+msgstr "Kopējais lietojums"
+
+#: cpu/cpu.cpp:39
+#, kde-format
+msgctxt "@title, Short for 'Total Usage'"
+msgid "Usage"
+msgstr "Lietojums"
+
+#: cpu/cpu.cpp:45
+#, kde-format
+msgctxt "@title"
+msgid "System Usage"
+msgstr "Sistēmas lietojums"
+
+#: cpu/cpu.cpp:46
+#, kde-format
+msgctxt "@title, Short for 'System Usage'"
+msgid "System"
+msgstr "Sistēma"
+
+#: cpu/cpu.cpp:46
+#, kde-format
+msgctxt "@title, Short for '%1 System Usage'"
+msgid "%1 System"
+msgstr "%1 sistēma"
+
+#: cpu/cpu.cpp:52
+#, kde-format
+msgctxt "@title"
+msgid "User Usage"
+msgstr "Lietotāja lietojums"
+
+#: cpu/cpu.cpp:53
+#, kde-format
+msgctxt "@title, Short for 'User Usage'"
+msgid "User"
+msgstr "Lietotājs"
+
+#: cpu/cpu.cpp:53
+#, kde-format
+msgctxt "@title, Short for '%1 User Usage'"
+msgid "%1 User"
+msgstr "%1 lietotājs"
+
+#: cpu/cpu.cpp:59
+#, kde-format
+msgctxt "@title"
+msgid "Wait Usage"
+msgstr "Gaidīšanas lietojums"
+
+#: cpu/cpu.cpp:60
+#, kde-format
+msgctxt "@title, Short for 'Wait Load'"
+msgid "Wait"
+msgstr "Gaidīšana"
+
+#: cpu/cpu.cpp:60
+#, kde-format
+msgctxt "@title, Short for '%1 Wait Load'"
+msgid "%1 Wait"
+msgstr "%1 gaidīšana"
+
+#: cpu/cpu.cpp:85
+#, kde-format
+msgctxt "@title"
+msgid "Current Frequency"
+msgstr "Pašreizējā frekvence"
+
+#: cpu/cpu.cpp:87
+#, kde-format
+msgctxt "@info"
+msgid "Current frequency of the CPU"
+msgstr "CPU pašreizējā frekvence"
+
+#: cpu/cpu.cpp:92
+#, kde-format
+msgctxt "@title"
+msgid "Current Temperature"
+msgstr "Pašreizējā temperatūra"
+
+#: cpu/cpu.cpp:100
+#, kde-format
+msgctxt "@title"
+msgid "All"
+msgstr "Visi"
+
+#: cpu/cpu.cpp:120
+#, kde-format
+msgctxt "@title"
+msgid "Maximum CPU Frequency"
+msgstr "Maksimālā CPU frekvence"
+
+#: cpu/cpu.cpp:121
+#, kde-format
+msgctxt "@title, Short for 'Maximum CPU Frequency'"
+msgid "Max Frequency"
+msgstr "Maks. frekvence"
+
+#: cpu/cpu.cpp:122
+#, kde-format
+msgctxt "@info"
+msgid "Current maximum frequency between all CPUs"
+msgstr "Pašreizējā maksimālā frekvence starp visiem CPU"
+
+#: cpu/cpu.cpp:127
+#, kde-format
+msgctxt "@title"
+msgid "Minimum CPU Frequency"
+msgstr "Minimālā CPU frekvence"
+
+#: cpu/cpu.cpp:128
+#, kde-format
+msgctxt "@title, Short for 'Minimum CPU Frequency'"
+msgid "Min Frequency"
+msgstr "Min. frekvence"
+
+#: cpu/cpu.cpp:129
+#, kde-format
+msgctxt "@info"
+msgid "Current minimum frequency between all CPUs"
+msgstr "Pašreizējā minimālā frekvence starp visiem CPU"
+
+#: cpu/cpu.cpp:134
+#, kde-format
+msgctxt "@title"
+msgid "Average CPU Frequency"
+msgstr "Vidējā CPU frekvence"
+
+#: cpu/cpu.cpp:135
+#, kde-format
+msgctxt "@title, Short for 'Average CPU Frequency'"
+msgid "Average Frequency"
+msgstr "Vidējā frekvence"
+
+#: cpu/cpu.cpp:136
+#, kde-format
+msgctxt "@info"
+msgid "Current average frequency between all CPUs"
+msgstr "Pašreizējā vidējā frekvence starp visiem CPU"
+
+#: cpu/cpu.cpp:141
+#, kde-format
+msgctxt "@title"
+msgid "Maximum CPU Temperature"
+msgstr "Maksimālā CPU temperatūra"
+
+#: cpu/cpu.cpp:142
+#, kde-format
+msgctxt "@title, Short for 'Maximum CPU Temperature'"
+msgid "Max Temperature"
+msgstr "Maks. temperatūra"
+
+#: cpu/cpu.cpp:148
+#, kde-format
+msgctxt "@title"
+msgid "Minimum CPU Temperature"
+msgstr "Minimālā CPU temperatūra"
+
+#: cpu/cpu.cpp:149
+#, kde-format
+msgctxt "@title, Short for 'Minimum CPU Temperature'"
+msgid "Min Temperature"
+msgstr "Min. temperatūra"
+
+#: cpu/cpu.cpp:155
+#, kde-format
+msgctxt "@title"
+msgid "Average CPU Temperature"
+msgstr "Vidējā CPU temperatūra"
+
+#: cpu/cpu.cpp:156
+#, kde-format
+msgctxt "@title, Short for 'Average CPU Temperature'"
+msgid "Average Temperature"
+msgstr "Vidējā temperatūra"
+
+#: cpu/cpu.cpp:172
+#, kde-format
+msgctxt "@title"
+msgid "Number of CPUs"
+msgstr "CPU skaits"
+
+#: cpu/cpu.cpp:173
+#, kde-format
+msgctxt "@title, Short fort 'Number of CPUs'"
+msgid "CPUs"
+msgstr "CPU"
+
+#: cpu/cpu.cpp:174
+#, kde-format
+msgctxt "@info"
+msgid "Number of physical CPUs installed in the system"
+msgstr "Sistēmā uzstādīto fizisko CPU skaits"
+
+#: cpu/cpu.cpp:176
+#, kde-format
+msgctxt "@title"
+msgid "Number of Logical Cores"
+msgstr "Loģisko kodolu skaits"
+
+#: cpu/cpu.cpp:177
+#, kde-format
+msgctxt "@title, Short for 'Number of Logical Cores'"
+msgid "Logical Cores"
+msgstr "Loģiskie kodoli"
+
+#: cpu/cpu.cpp:178
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Number of logical CPU cores across all physical CPUs, counting each hardware "
+"thread"
+msgstr ""
+"Loģisko CPU kodolu skaits visos fiziskajos CPU, skaitot katru aparatūras "
+"pavedienu"
+
+#: cpu/cpu.cpp:180
+#, kde-format
+msgctxt "@title"
+msgid "Number of Physical Cores"
+msgstr "Fizisko kodolu skaits"
+
+#: cpu/cpu.cpp:181
+#, kde-format
+msgctxt "@title, Short for 'Number of Physical Cores'"
+msgid "Physical Cores"
+msgstr "Fiziskie kodoli"
+
+#: cpu/cpu.cpp:182
+#, kde-format
+msgctxt "@info"
+msgid "Number of physical CPU cores across all physical CPUs"
+msgstr "Fizisko CPU kodolu skaits visos fiziskajos CPU"
+
+#: cpu/cpuplugin.cpp:19
+#, kde-format
+msgid "CPUs"
+msgstr "CPU"
+
+#: cpu/freebsdcpuplugin.cpp:159
+#, kde-format
+msgctxt "@title"
+msgid "CPU %1"
+msgstr "CPU %1"
+
+#: cpu/linuxcpuplugin.cpp:42 cpu/linuxcpuplugin.cpp:56
+#, kde-format
+msgctxt "@title"
+msgid "Core %1"
+msgstr "Kodols %1"
+
+#: cpu/linuxcpuplugin.cpp:66
+#, kde-format
+msgctxt "@title"
+msgid "CPU %1 Core %2"
+msgstr "CPU %1, kodols %2"
+
+#: cpu/loadaverages.cpp:13
+#, kde-format
+msgctxt "@title"
+msgid "Load Averages"
+msgstr "Vidējā noslodze"
+
+#: cpu/loadaverages.cpp:14
+#, kde-format
+msgctxt "@title"
+msgid "Load average (1 minute)"
+msgstr "Vidējā noslodze (1 minūtē)"
+
+#: cpu/loadaverages.cpp:15
+#, kde-format
+msgctxt "@title"
+msgid "Load average (5 minutes)"
+msgstr "Vidējā noslodze (5 minūtēs)"
+
+#: cpu/loadaverages.cpp:16
+#, kde-format
+msgctxt "@title"
+msgid "Load average (15 minute)"
+msgstr "Vidējā noslodze (15 minūtēs)"
+
+#: cpu/loadaverages.cpp:18
+#, kde-format
+msgctxt "@title,  Short for 'Load average (1 minute)"
+msgid "Load average (1m)"
+msgstr "Vid. noslodze (1 min)"
+
+#: cpu/loadaverages.cpp:19
+#, kde-format
+msgctxt "@title,  Short for 'Load average (5 minutes)"
+msgid "Load average (5m)"
+msgstr "Vid. noslodze (5 min)"
+
+#: cpu/loadaverages.cpp:20
+#, kde-format
+msgctxt "@title,  Short for 'Load average (15 minutes)"
+msgid "Load average (15m)"
+msgstr "Vid. noslodze (15 min)"
+
+#: cpu/loadaverages.cpp:22
+#, kde-format
+msgctxt "@info"
+msgid "Number of jobs in the run queue averaged over 1 minute"
+msgstr "Vidējais darbu skaits izpildes rindā 1 minūtē"
+
+#: cpu/loadaverages.cpp:23
+#, kde-format
+msgctxt "@info"
+msgid "Number of jobs in the run queue averaged over 5 minutes"
+msgstr "Vidējais darbu skaits izpildes rindā 5 minūtēs"
+
+#: cpu/loadaverages.cpp:24
+#, kde-format
+msgctxt "@info"
+msgid "Number of jobs in the run queue averaged over 15 minutes"
+msgstr "Vidējais darbu skaits izpildes rindā 15 minūtēs"
+
+#: disks/disks.cpp:81 disks/disks.cpp:287
+#, kde-format
+msgctxt "@title"
+msgid "Total Space"
+msgstr "Kopējā vieta"
+
+#: disks/disks.cpp:83 disks/disks.cpp:288
+#, kde-format
+msgctxt "@title Short for 'Total Space'"
+msgid "Total"
+msgstr "Kopā"
+
+#: disks/disks.cpp:87 disks/disks.cpp:310
+#, kde-format
+msgctxt "@title"
+msgid "Read Rate"
+msgstr "Lasīšanas ātrums"
+
+#: disks/disks.cpp:89 disks/disks.cpp:311
+#, kde-format
+msgctxt "@title Short for 'Read Rate'"
+msgid "Read"
+msgstr "Lasīšana"
+
+#: disks/disks.cpp:93 disks/disks.cpp:317
+#, kde-format
+msgctxt "@title"
+msgid "Write Rate"
+msgstr "Rakstīšanas ātrums"
+
+#: disks/disks.cpp:95 disks/disks.cpp:318
+#, kde-format
+msgctxt "@title Short for 'Write Rate'"
+msgid "Write"
+msgstr "Rakstīšana"
+
+#: disks/disks.cpp:100 disks/disks.cpp:302
+#, kde-format
+msgctxt "@title"
+msgid "Used Space"
+msgstr "Izmantotā vieta"
+
+#: disks/disks.cpp:102 disks/disks.cpp:303
+#, kde-format
+msgctxt "@title Short for 'Used Space'"
+msgid "Used"
+msgstr "Izmantots"
+
+#: disks/disks.cpp:107 disks/disks.cpp:294
+#, kde-format
+msgctxt "@title"
+msgid "Free Space"
+msgstr "Brīvā vieta"
+
+#: disks/disks.cpp:109 disks/disks.cpp:295
+#, kde-format
+msgctxt "@title Short for 'Free Space'"
+msgid "Free"
+msgstr "Brīvs"
+
+#: disks/disks.cpp:114 disks/disks.cpp:328
+#, kde-format
+msgctxt "@title"
+msgid "Percentage Used"
+msgstr "Izmantots procentos"
+
+#: disks/disks.cpp:118 disks/disks.cpp:324
+#, kde-format
+msgctxt "@title"
+msgid "Percentage Free"
+msgstr "Brīvs procentos"
+
+#: disks/disks.cpp:165
+#, kde-format
+msgid "Disks"
+msgstr "Diski"
+
+#: disks/disks.cpp:272
+#, kde-format
+msgctxt "@title"
+msgid "All Disks"
+msgstr "Visi diski"
+
+#: disks/disks.cpp:325
+#, kde-format
+msgctxt "@title, Short for `Percentage Free"
+msgid "Free"
+msgstr "Brīvs"
+
+#: disks/disks.cpp:329
+#, kde-format
+msgctxt "@title, Short for `Percentage Used"
+msgid "Used"
+msgstr "Izmantots"
+
+#: gpu/AllGpus.cpp:14
+#, kde-format
+msgctxt "@title"
+msgid "All GPUs"
+msgstr "Visi GPU"
+
+#: gpu/AllGpus.cpp:16
+#, kde-format
+msgctxt "@title"
+msgid "All GPUs Usage"
+msgstr "Visu GPU lietojums"
+
+#: gpu/AllGpus.cpp:17
+#, kde-format
+msgctxt "@title Short for 'All GPUs Usage'"
+msgid "Usage"
+msgstr "Lietojums"
+
+#: gpu/AllGpus.cpp:26
+#, kde-format
+msgctxt "@title"
+msgid "All GPUs Total Memory"
+msgstr "Visu GPU kopējā atmiņa"
+
+#: gpu/AllGpus.cpp:27
+#, kde-format
+msgctxt "@title Short for 'All GPUs Total Memory'"
+msgid "Total"
+msgstr "Kopā"
+
+#: gpu/AllGpus.cpp:31
+#, kde-format
+msgctxt "@title"
+msgid "All GPUs Used Memory"
+msgstr "Visu GPU izmantotā atmiņa"
+
+#: gpu/AllGpus.cpp:32
+#, kde-format
+msgctxt "@title Short for 'All GPUs Used Memory'"
+msgid "Used"
+msgstr "Izmantots"
+
+#: gpu/AllGpus.cpp:37
+#, kde-format
+msgctxt "@title"
+msgid "All GPUs Used Memory Percentage"
+msgstr "Visu GPU izmantotā atmiņa procentos"
+
+#: gpu/GpuDevice.cpp:26
+#, kde-format
+msgctxt "@title"
+msgid "Usage"
+msgstr "Lietojums"
+
+#: gpu/GpuDevice.cpp:32
+#, kde-format
+msgctxt "@title"
+msgid "Total Video Memory"
+msgstr "Kopējā video atmiņa"
+
+#: gpu/GpuDevice.cpp:34
+#, kde-format
+msgctxt "@title Short for Total Video Memory"
+msgid "Total"
+msgstr "Kopā"
+
+#: gpu/GpuDevice.cpp:37
+#, kde-format
+msgctxt "@title"
+msgid "Video Memory Used"
+msgstr "Izmantotā video atmiņa"
+
+#: gpu/GpuDevice.cpp:39
+#, kde-format
+msgctxt "@title Short for Video Memory Used"
+msgid "Used"
+msgstr "Izmantots"
+
+#: gpu/GpuDevice.cpp:42
+#, kde-format
+msgctxt "@title"
+msgid "Video Memory Used Percentage"
+msgstr "Izmantotā video atmiņa procentos"
+
+#: gpu/GpuDevice.cpp:47
+#, kde-format
+msgctxt "@title"
+msgid "Frequency"
+msgstr "Frekvence"
+
+#: gpu/GpuDevice.cpp:51
+#, kde-format
+msgctxt "@title"
+msgid "Memory Frequency"
+msgstr "Atmiņas frekvence"
+
+#: gpu/GpuDevice.cpp:55
+#, kde-format
+msgctxt "@title"
+msgid "Temperature"
+msgstr "Temperatūra"
+
+#: gpu/GpuDevice.cpp:59 power/power.cpp:116
+#, kde-format
+msgctxt "@title"
+msgid "Power"
+msgstr "Jauda"
+
+#: gpu/GpuPlugin.cpp:32
+#, kde-format
+msgctxt "@title"
+msgid "GPU"
+msgstr "GPU"
+
+#: gpu/LinuxIntelGpu.cpp:40 gpu/LinuxXeGpu.cpp:91
+#, kde-format
+msgctxt "@title"
+msgid "Video Usage"
+msgstr "Video lietojums"
+
+#: gpu/LinuxXeGpu.cpp:78
+#, kde-format
+msgctxt "@title"
+msgid "Fan %1"
+msgstr "Ventilators %1"
+
+#: gpu/LinuxXeGpu.cpp:86
+#, kde-format
+msgctxt "@title"
+msgid "VRAM Temperature"
+msgstr "VRAM temperatūra"
+
+#: lmsensors/lmsensors.cpp:22
+#, kde-format
+msgid "Hardware Sensors"
+msgstr "Aparatūras sensori"
+
+#: memory/backend.cpp:17
+#, kde-format
+msgctxt "@title"
+msgid "Physical Memory"
+msgstr "Fiziskā atmiņa"
+
+#: memory/backend.cpp:18
+#, kde-format
+msgctxt "@title"
+msgid "Swap Memory"
+msgstr "Maiņatmiņa"
+
+#: memory/backend.cpp:39
+#, kde-format
+msgctxt "@title"
+msgid "Total Physical Memory"
+msgstr "Kopējā fiziskā atmiņa"
+
+#: memory/backend.cpp:40
+#, kde-format
+msgctxt "@title, Short for 'Total Physical Memory'"
+msgid "Total"
+msgstr "Kopā"
+
+#: memory/backend.cpp:44
+#, kde-format
+msgctxt "@title"
+msgid "Used Physical Memory"
+msgstr "Izmantotā fiziskā atmiņa"
+
+#: memory/backend.cpp:45
+#, kde-format
+msgctxt "@title, Short for 'Used Physical Memory'"
+msgid "Used"
+msgstr "Izmantots"
+
+#: memory/backend.cpp:49
+#, kde-format
+msgctxt "@title"
+msgid "Used Physical Memory Percentage"
+msgstr "Izmantotā fiziskā atmiņa procentos"
+
+#: memory/backend.cpp:53
+#, kde-format
+msgctxt "@title"
+msgid "Free Physical Memory"
+msgstr "Brīvā fiziskā atmiņa"
+
+#: memory/backend.cpp:54
+#, kde-format
+msgctxt "@title, Short for 'Free Physical Memory'"
+msgid "Free"
+msgstr "Brīvs"
+
+#: memory/backend.cpp:58
+#, kde-format
+msgctxt "@title"
+msgid "Free Physical Memory Percentage"
+msgstr "Brīvā fiziskā atmiņa procentos"
+
+#: memory/backend.cpp:62
+#, kde-format
+msgctxt "@title"
+msgid "Application Memory"
+msgstr "Programmu atmiņa"
+
+#: memory/backend.cpp:63
+#, kde-format
+msgctxt "@title, Short for 'Application Memory'"
+msgid "Application"
+msgstr "Programmas"
+
+#: memory/backend.cpp:67
+#, kde-format
+msgctxt "@title"
+msgid "Application Memory Percentage"
+msgstr "Programmu atmiņa procentos"
+
+#: memory/backend.cpp:71
+#, kde-format
+msgctxt "@title"
+msgid "Cache Memory"
+msgstr "Kešatmiņa"
+
+#: memory/backend.cpp:72
+#, kde-format
+msgctxt "@title, Short for 'Cache Memory'"
+msgid "Cache"
+msgstr "Kešatmiņa"
+
+#: memory/backend.cpp:76
+#, kde-format
+msgctxt "@title"
+msgid "Cache Memory Percentage"
+msgstr "Kešatmiņa procentos"
+
+#: memory/backend.cpp:80
+#, kde-format
+msgctxt "@title"
+msgid "Buffer Memory"
+msgstr "Bufera atmiņa"
+
+#: memory/backend.cpp:81
+#, kde-format
+msgctxt "@title, Short for 'Buffer Memory'"
+msgid "Buffer"
+msgstr "Buferis"
+
+#: memory/backend.cpp:82
+#, kde-format
+msgid "Amount of memory used for caching disk blocks"
+msgstr "Disku bloku kešošanai izmantotās atmiņas apjoms"
+
+#: memory/backend.cpp:86
+#, kde-format
+msgctxt "@title"
+msgid "Buffer Memory Percentage"
+msgstr "Bufera atmiņa procentos"
+
+#: memory/backend.cpp:90
+#, kde-format
+msgctxt "@title"
+msgid "Total Swap Memory"
+msgstr "Kopējā maiņatmiņa"
+
+#: memory/backend.cpp:91
+#, kde-format
+msgctxt "@title, Short for 'Total Swap Memory'"
+msgid "Total"
+msgstr "Kopā"
+
+#: memory/backend.cpp:95
+#, kde-format
+msgctxt "@title"
+msgid "Used Swap Memory"
+msgstr "Izmantotā maiņatmiņa"
+
+#: memory/backend.cpp:96
+#, kde-format
+msgctxt "@title, Short for 'Used Swap Memory'"
+msgid "Used"
+msgstr "Izmantots"
+
+#: memory/backend.cpp:100
+#, kde-format
+msgctxt "@title"
+msgid "Used Swap Memory Percentage"
+msgstr "Izmantotā maiņatmiņa procentos"
+
+#: memory/backend.cpp:104
+#, kde-format
+msgctxt "@title"
+msgid "Free Swap Memory"
+msgstr "Brīvā maiņatmiņa"
+
+#: memory/backend.cpp:105
+#, kde-format
+msgctxt "@title, Short for 'Free Swap Memory'"
+msgid "Free"
+msgstr "Brīvs"
+
+#: memory/backend.cpp:109
+#, kde-format
+msgctxt "@title"
+msgid "Free Swap Memory Percentage"
+msgstr "Brīvā maiņatmiņa procentos"
+
+#: memory/memory.cpp:24
+#, kde-format
+msgctxt "@title"
+msgid "Memory"
+msgstr "Atmiņa"
+
+#: network/AllDevicesObject.cpp:16
+#, kde-format
+msgctxt "@title"
+msgid "All Network Devices"
+msgstr "Visas tīkla ierīces"
+
+#: network/AllDevicesObject.cpp:18 network/AllDevicesObject.cpp:28
+#: network/NetworkDevice.cpp:66 network/NetworkDevice.cpp:76
+#, kde-format
+msgctxt "@title"
+msgid "Download Rate"
+msgstr "Lejupielādes ātrums"
+
+#: network/AllDevicesObject.cpp:19 network/AllDevicesObject.cpp:29
+#: network/NetworkDevice.cpp:67 network/NetworkDevice.cpp:77
+#, kde-format
+msgctxt "@title Short for Download Rate"
+msgid "Download"
+msgstr "Lejupielāde"
+
+#: network/AllDevicesObject.cpp:23 network/AllDevicesObject.cpp:33
+#: network/NetworkDevice.cpp:71 network/NetworkDevice.cpp:81
+#, kde-format
+msgctxt "@title"
+msgid "Upload Rate"
+msgstr "Augšupielādes ātrums"
+
+#: network/AllDevicesObject.cpp:24 network/AllDevicesObject.cpp:34
+#: network/NetworkDevice.cpp:72 network/NetworkDevice.cpp:82
+#, kde-format
+msgctxt "@title Short for Upload Rate"
+msgid "Upload"
+msgstr "Augšupielāde"
+
+#: network/AllDevicesObject.cpp:38 network/NetworkDevice.cpp:86
+#, kde-format
+msgctxt "@title"
+msgid "Total Downloaded"
+msgstr "Kopā lejupielādēts"
+
+#: network/AllDevicesObject.cpp:39 network/NetworkDevice.cpp:87
+#, kde-format
+msgctxt "@title Short for Total Downloaded"
+msgid "Downloaded"
+msgstr "Lejupielādēts"
+
+#: network/AllDevicesObject.cpp:43 network/NetworkDevice.cpp:91
+#, kde-format
+msgctxt "@title"
+msgid "Total Uploaded"
+msgstr "Kopā augšupielādēts"
+
+#: network/AllDevicesObject.cpp:44 network/NetworkDevice.cpp:92
+#, kde-format
+msgctxt "@title Short for Total Uploaded"
+msgid "Uploaded"
+msgstr "Augšupielādēts"
+
+#: network/NetworkDevice.cpp:15
+#, kde-format
+msgctxt "@title"
+msgid "Network Name"
+msgstr "Tīkla nosaukums"
+
+#: network/NetworkDevice.cpp:16
+#, kde-format
+msgctxt "@title Short of Network Name"
+msgid "Name"
+msgstr "Nosaukums"
+
+#: network/NetworkDevice.cpp:19
+#, kde-format
+msgctxt "@title"
+msgid "Signal Strength"
+msgstr "Signāla stiprums"
+
+#: network/NetworkDevice.cpp:20
+#, kde-format
+msgctxt "@title Short of Signal Strength"
+msgid "Signal"
+msgstr "Signāls"
+
+#: network/NetworkDevice.cpp:26
+#, kde-format
+msgctxt "@title"
+msgid "IPv4 Address"
+msgstr "IPv4 adrese"
+
+#: network/NetworkDevice.cpp:27
+#, kde-format
+msgctxt "@title Short of IPv4 Address"
+msgid "IPv4"
+msgstr "IPv4"
+
+#: network/NetworkDevice.cpp:30
+#, kde-format
+msgctxt "@title"
+msgid "IPv4 Gateway"
+msgstr "IPv4 vārteja"
+
+#: network/NetworkDevice.cpp:31
+#, kde-format
+msgctxt "@title Short of IPv4 Gateway"
+msgid "IPv4 Gateway"
+msgstr "IPv4 vārteja"
+
+#: network/NetworkDevice.cpp:34
+#, kde-format
+msgctxt "@title"
+msgid "IPv4 Subnet Mask"
+msgstr "IPv4 apakštīkla maska"
+
+#: network/NetworkDevice.cpp:35
+#, kde-format
+msgctxt "@title Short of IPv4 Subnet Mask"
+msgid "IPv4 Subnet Mask"
+msgstr "IPv4 apakštīkla maska"
+
+#: network/NetworkDevice.cpp:38
+#, kde-format
+msgctxt "@title"
+msgid "IPv4 with Prefix Length"
+msgstr "IPv4 ar priedēkļa garumu"
+
+#: network/NetworkDevice.cpp:39
+#, kde-format
+msgctxt "@title Short of IPv4 Prefix Length"
+msgid "IPv4"
+msgstr "IPv4"
+
+#: network/NetworkDevice.cpp:42
+#, kde-format
+msgctxt "@title"
+msgid "IPv4 DNS"
+msgstr "IPv4 DNS"
+
+#: network/NetworkDevice.cpp:43
+#, kde-format
+msgctxt "@title Short of IPv4 DNS"
+msgid "IPv4 DNS"
+msgstr "IPv4 DNS"
+
+#: network/NetworkDevice.cpp:46
+#, kde-format
+msgctxt "@title"
+msgid "IPv6 Address"
+msgstr "IPv6 adrese"
+
+#: network/NetworkDevice.cpp:47
+#, kde-format
+msgctxt "@title Short of IPv6 Address"
+msgid "IPv6"
+msgstr "IPv6"
+
+#: network/NetworkDevice.cpp:50
+#, kde-format
+msgctxt "@title"
+msgid "IPv6 Gateway"
+msgstr "IPv6 vārteja"
+
+#: network/NetworkDevice.cpp:51
+#, kde-format
+msgctxt "@title Short of IPv6 Gateway"
+msgid "IPv6 Gateway"
+msgstr "IPv6 vārteja"
+
+#: network/NetworkDevice.cpp:54
+#, kde-format
+msgctxt "@title"
+msgid "IPv6 Subnet Mask"
+msgstr "IPv6 apakštīkla maska"
+
+#: network/NetworkDevice.cpp:55
+#, kde-format
+msgctxt "@title Short of IPv6 Subnet Mask"
+msgid "IPv6 Subnet Mask"
+msgstr "IPv6 apakštīkla maska"
+
+#: network/NetworkDevice.cpp:58
+#, kde-format
+msgctxt "@title"
+msgid "IPv6 with Prefix Length"
+msgstr "IPv6 ar priedēkļa garumu"
+
+#: network/NetworkDevice.cpp:59
+#, kde-format
+msgctxt "@title Short of IPv6 Prefix Length"
+msgid "IPv6"
+msgstr "IPv6"
+
+#: network/NetworkDevice.cpp:62
+#, kde-format
+msgctxt "@title"
+msgid "IPv6 DNS"
+msgstr "IPv6 DNS"
+
+#: network/NetworkDevice.cpp:63
+#, kde-format
+msgctxt "@title Short of IPv6 DNS"
+msgid "IPv6 DNS"
+msgstr "IPv6 DNS"
+
+#: network/NetworkPlugin.cpp:46
+#, kde-format
+msgctxt "@title"
+msgid "Network Devices"
+msgstr "Tīkla ierīces"
+
+#: osinfo/osinfo.cpp:110
+#, kde-format
+msgctxt "@title"
+msgid "Operating System"
+msgstr "Operētājsistēma"
+
+#: osinfo/osinfo.cpp:112
+#, kde-format
+msgctxt "@title"
+msgid "Kernel"
+msgstr "Kodols"
+
+#: osinfo/osinfo.cpp:113
+#, kde-format
+msgctxt "@title"
+msgid "Kernel Name"
+msgstr "Kodola nosaukums"
+
+#: osinfo/osinfo.cpp:114
+#, kde-format
+msgctxt "@title"
+msgid "Kernel Version"
+msgstr "Kodola versija"
+
+#: osinfo/osinfo.cpp:115
+#, kde-format
+msgctxt "@title"
+msgid "Kernel Name and Version"
+msgstr "Kodola nosaukums un versija"
+
+#: osinfo/osinfo.cpp:116
+#, kde-format
+msgctxt "@title Kernel Name and Version"
+msgid "Kernel"
+msgstr "Kodols"
+
+#: osinfo/osinfo.cpp:118
+#, kde-format
+msgctxt "@title"
+msgid "System"
+msgstr "Sistēma"
+
+#: osinfo/osinfo.cpp:119
+#, kde-format
+msgctxt "@title"
+msgid "Hostname"
+msgstr "Resursdatora nosaukums"
+
+#: osinfo/osinfo.cpp:120
+#, kde-format
+msgctxt "@title"
+msgid "Operating System Name"
+msgstr "Operētājsistēmas nosaukums"
+
+#: osinfo/osinfo.cpp:121
+#, kde-format
+msgctxt "@title"
+msgid "Operating System Version"
+msgstr "Operētājsistēmas versija"
+
+#: osinfo/osinfo.cpp:122
+#, kde-format
+msgctxt "@title"
+msgid "Operating System Name and Version"
+msgstr "Operētājsistēmas nosaukums un versija"
+
+#: osinfo/osinfo.cpp:123
+#, kde-format
+msgctxt "@title Operating System Name and Version"
+msgid "OS"
+msgstr "OS"
+
+#: osinfo/osinfo.cpp:124
+#, kde-format
+msgctxt "@title"
+msgid "Operating System Logo"
+msgstr "Operētājsistēmas logotips"
+
+#: osinfo/osinfo.cpp:125
+#, kde-format
+msgctxt "@title"
+msgid "Operating System URL"
+msgstr "Operētājsistēmas URL"
+
+#: osinfo/osinfo.cpp:126
+#, kde-format
+msgctxt "@title"
+msgid "Uptime"
+msgstr "Darbības laiks"
+
+#: osinfo/osinfo.cpp:129
+#, kde-format
+msgctxt "@title"
+msgid "KDE Plasma"
+msgstr "KDE Plasma"
+
+#: osinfo/osinfo.cpp:130
+#, kde-format
+msgctxt "@title"
+msgid "Qt Version"
+msgstr "„Qt“ versija"
+
+#: osinfo/osinfo.cpp:131
+#, kde-format
+msgctxt "@title"
+msgid "KDE Frameworks Version"
+msgstr "KDE „Frameworks“ versija"
+
+#: osinfo/osinfo.cpp:132
+#, kde-format
+msgctxt "@title"
+msgid "KDE Plasma Version"
+msgstr "KDE „Plasma“ versija"
+
+#: osinfo/osinfo.cpp:133
+#, kde-format
+msgctxt "@title"
+msgid "Window System"
+msgstr "Logu sistēma"
+
+#: osinfo/osinfo.cpp:175
+#, kde-format
+msgctxt "@info"
+msgid "Unknown"
+msgstr "Nezināms"
+
+#: power/power.cpp:44 power/power.cpp:45
+#, kde-format
+msgctxt "@title"
+msgid "Design Capacity"
+msgstr "Projektētā ietilpība"
+
+#: power/power.cpp:47
+#, kde-format
+msgid "Amount of energy that the Battery was designed to hold"
+msgstr "Enerģijas daudzums, kādu baterijai bija paredzēts uzkrāt"
+
+#: power/power.cpp:53 power/power.cpp:54 power/power.cpp:72
+#, kde-format
+msgctxt "@title"
+msgid "Current Capacity"
+msgstr "Pašreizējā ietilpība"
+
+#: power/power.cpp:56
+#, kde-format
+msgid "Amount of energy that the battery can currently hold"
+msgstr "Enerģijas daudzums, kādu baterija pašlaik spēj uzkrāt"
+
+#: power/power.cpp:62 power/power.cpp:63
+#, kde-format
+msgctxt "@title"
+msgid "Health"
+msgstr "Veselība"
+
+#: power/power.cpp:65
+#, kde-format
+msgid "Percentage of the design capacity that the battery can hold"
+msgstr "Projektētās ietilpības daļa procentos, kādu baterija spēj uzkrāt"
+
+#: power/power.cpp:71
+#, kde-format
+msgctxt "@title"
+msgid "Charge"
+msgstr "Uzlāde"
+
+#: power/power.cpp:74
+#, kde-format
+msgid "Amount of energy that the battery is currently holding"
+msgstr "Enerģijas daudzums, kas pašlaik ir baterijā"
+
+#: power/power.cpp:80 power/power.cpp:81
+#, kde-format
+msgctxt "@title"
+msgid "Charge Percentage"
+msgstr "Uzlāde procentos"
+
+#: power/power.cpp:83
+#, kde-format
+msgid ""
+"Percentage of the current capacity that the battery is currently holding"
+msgstr "Pašreizējās ietilpības daļa procentos, kas pašlaik ir baterijā"
+
+#: power/power.cpp:90
+#, kde-format
+msgctxt "@title"
+msgid "Charging Rate"
+msgstr "Uzlādes ātrums"
+
+#: power/power.cpp:91
+#, kde-format
+msgctxt "@title"
+msgid "Charging  Rate"
+msgstr "Uzlādes ātrums"
+
+#: power/power.cpp:93
+#, kde-format
+msgid ""
+"Power that the battery is being charged with (positive) or discharged "
+"(negative)"
+msgstr ""
+"Jauda, ar kādu baterija tiek uzlādēta (pozitīva) vai izlādēta (negatīva)"
+
+#: pressure/pressure.cpp:134
+#, kde-format
+msgctxt "@title"
+msgid "Pressure"
+msgstr "Spiediens"
+
+#: pressure/pressure.cpp:136
+#, kde-format
+msgctxt "@title"
+msgid "Memory Pressure"
+msgstr "Atmiņas spiediens"
+
+#: pressure/pressure.cpp:137 pressure/pressure.cpp:165
+#: pressure/pressure.cpp:195
+#, kde-format
+msgctxt "@title"
+msgid "Some (10 second average)"
+msgstr "Daļējs (vidēji 10 sekundēs)"
+
+#: pressure/pressure.cpp:138
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"memory resources, averaged over 10 seconds"
+msgstr ""
+"Laika daļa procentos, kad vismaz viens uzdevums ir apturēts, gaidot "
+"pieejamus atmiņas resursus, vidēji 10 sekundēs"
+
+#: pressure/pressure.cpp:140 pressure/pressure.cpp:168
+#: pressure/pressure.cpp:198
+#, kde-format
+msgctxt "@title"
+msgid "Some (1 minute average)"
+msgstr "Daļējs (vidēji 1 minūtē)"
+
+#: pressure/pressure.cpp:141
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"memory resources, averaged over 1 minutes"
+msgstr ""
+"Laika daļa procentos, kad vismaz viens uzdevums ir apturēts, gaidot "
+"pieejamus atmiņas resursus, vidēji 1 minūtē"
+
+#: pressure/pressure.cpp:143 pressure/pressure.cpp:171
+#: pressure/pressure.cpp:201
+#, kde-format
+msgctxt "@title"
+msgid "Some (5 minute average)"
+msgstr "Daļējs (vidēji 5 minūtēs)"
+
+#: pressure/pressure.cpp:144
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"memory resources, averaged over 5 minutes"
+msgstr ""
+"Laika daļa procentos, kad vismaz viens uzdevums ir apturēts, gaidot "
+"pieejamus atmiņas resursus, vidēji 5 minūtēs"
+
+#: pressure/pressure.cpp:146 pressure/pressure.cpp:174
+#: pressure/pressure.cpp:204
+#, kde-format
+msgctxt "@title"
+msgid "Total Some Stall Time"
+msgstr "Kopējais daļējās aiztures laiks"
+
+#: pressure/pressure.cpp:147
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Amount of time that at least one task is stalled waiting for available "
+"memory resources, measured in microseconds"
+msgstr ""
+"Laiks mikrosekundēs, kad vismaz viens uzdevums ir apturēts, gaidot pieejamus "
+"atmiņas resursus"
+
+#: pressure/pressure.cpp:150 pressure/pressure.cpp:179
+#: pressure/pressure.cpp:209
+#, kde-format
+msgctxt "@title"
+msgid "Full (10 second average)"
+msgstr "Pilns (vidēji 10 sekundēs)"
+
+#: pressure/pressure.cpp:151
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"CPU resources, averaged over 10 seconds"
+msgstr ""
+"Laika daļa procentos, kad vismaz viens uzdevums ir apturēts, gaidot "
+"pieejamus CPU resursus, vidēji 10 sekundēs"
+
+#: pressure/pressure.cpp:153 pressure/pressure.cpp:182
+#: pressure/pressure.cpp:212
+#, kde-format
+msgctxt "@title"
+msgid "Full (1 minute average)"
+msgstr "Pilns (vidēji 1 minūtē)"
+
+#: pressure/pressure.cpp:154
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"CPU resources, averaged over 1 minutes"
+msgstr ""
+"Laika daļa procentos, kad vismaz viens uzdevums ir apturēts, gaidot "
+"pieejamus CPU resursus, vidēji 1 minūtē"
+
+#: pressure/pressure.cpp:156 pressure/pressure.cpp:185
+#: pressure/pressure.cpp:215
+#, kde-format
+msgctxt "@title"
+msgid "Full (5 minute average)"
+msgstr "Pilns (vidēji 5 minūtēs)"
+
+#: pressure/pressure.cpp:157
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"CPU resources, averaged over 5 minutes"
+msgstr ""
+"Laika daļa procentos, kad vismaz viens uzdevums ir apturēts, gaidot "
+"pieejamus CPU resursus, vidēji 5 minūtēs"
+
+#: pressure/pressure.cpp:159 pressure/pressure.cpp:188
+#: pressure/pressure.cpp:218
+#, kde-format
+msgctxt "@title"
+msgid "Total Full Stall Time"
+msgstr "Kopējais pilnās aiztures laiks"
+
+#: pressure/pressure.cpp:160
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Amount of time that at least one task is stalled waiting for available CPU "
+"resources, measured in microseconds"
+msgstr ""
+"Laiks mikrosekundēs, kad vismaz viens uzdevums ir apturēts, gaidot pieejamus "
+"CPU resursus"
+
+#: pressure/pressure.cpp:163
+#, kde-format
+msgctxt "@title"
+msgid "CPU Pressure"
+msgstr "CPU spiediens"
+
+#: pressure/pressure.cpp:166
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"IO resources, averaged over 10 seconds"
+msgstr ""
+"Laika daļa procentos, kad vismaz viens uzdevums ir apturēts, gaidot "
+"pieejamus IO resursus, vidēji 10 sekundēs"
+
+#: pressure/pressure.cpp:169
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"IO resources, averaged over 1 minutes"
+msgstr ""
+"Laika daļa procentos, kad vismaz viens uzdevums ir apturēts, gaidot "
+"pieejamus IO resursus, vidēji 1 minūtē"
+
+#: pressure/pressure.cpp:172
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"IO resources, averaged over 5 minutes"
+msgstr ""
+"Laika daļa procentos, kad vismaz viens uzdevums ir apturēts, gaidot "
+"pieejamus IO resursus, vidēji 5 minūtēs"
+
+#: pressure/pressure.cpp:175
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Amount of time that at least one task is stalled waiting for available IO "
+"resources, measured in microseconds"
+msgstr ""
+"Laiks mikrosekundēs, kad vismaz viens uzdevums ir apturēts, gaidot pieejamus "
+"IO resursus"
+
+#: pressure/pressure.cpp:180
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available memory "
+"resources, averaged over 10 seconds"
+msgstr ""
+"Laika daļa procentos, kad visi uzdevumi ir apturēti, gaidot pieejamus "
+"atmiņas resursus, vidēji 10 sekundēs"
+
+#: pressure/pressure.cpp:183
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available memory "
+"resources, averaged over 1 minutes"
+msgstr ""
+"Laika daļa procentos, kad visi uzdevumi ir apturēti, gaidot pieejamus "
+"atmiņas resursus, vidēji 1 minūtē"
+
+#: pressure/pressure.cpp:186
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available memory "
+"resources, averaged over 5 minutes"
+msgstr ""
+"Laika daļa procentos, kad visi uzdevumi ir apturēti, gaidot pieejamus "
+"atmiņas resursus, vidēji 5 minūtēs"
+
+#: pressure/pressure.cpp:189
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Amount of time that all tasks are stalled waiting for available memory "
+"resources, measured in microseconds"
+msgstr ""
+"Laiks mikrosekundēs, kad visi uzdevumi ir apturēti, gaidot pieejamus atmiņas "
+"resursus"
+
+#: pressure/pressure.cpp:193
+#, kde-format
+msgctxt "@title"
+msgid "IO Pressure"
+msgstr "IO spiediens"
+
+#: pressure/pressure.cpp:196
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available CPU "
+"resources, averaged over 10 seconds"
+msgstr ""
+"Laika daļa procentos, kad visi uzdevumi ir apturēti, gaidot pieejamus CPU "
+"resursus, vidēji 10 sekundēs"
+
+#: pressure/pressure.cpp:199
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available CPU "
+"resources, averaged over 1 minutes"
+msgstr ""
+"Laika daļa procentos, kad visi uzdevumi ir apturēti, gaidot pieejamus CPU "
+"resursus, vidēji 1 minūtē"
+
+#: pressure/pressure.cpp:202
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available CPU "
+"resources, averaged over 5 minutes"
+msgstr ""
+"Laika daļa procentos, kad visi uzdevumi ir apturēti, gaidot pieejamus CPU "
+"resursus, vidēji 5 minūtēs"
+
+#: pressure/pressure.cpp:205
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Amount of time that all tasks are stalled waiting for available CPU "
+"resources, measured in microseconds"
+msgstr ""
+"Laiks mikrosekundēs, kad visi uzdevumi ir apturēti, gaidot pieejamus CPU "
+"resursus"
+
+#: pressure/pressure.cpp:210
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available IO "
+"resources, averaged over 10 seconds"
+msgstr ""
+"Laika daļa procentos, kad visi uzdevumi ir apturēti, gaidot pieejamus IO "
+"resursus, vidēji 10 sekundēs"
+
+#: pressure/pressure.cpp:213
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available IO "
+"resources, averaged over 1 minutes"
+msgstr ""
+"Laika daļa procentos, kad visi uzdevumi ir apturēti, gaidot pieejamus IO "
+"resursus, vidēji 1 minūtē"
+
+#: pressure/pressure.cpp:216
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available IO "
+"resources, averaged over 5 minutes"
+msgstr ""
+"Laika daļa procentos, kad visi uzdevumi ir apturēti, gaidot pieejamus IO "
+"resursus, vidēji 5 minūtēs"
+
+#: pressure/pressure.cpp:219
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Amount of time that all tasks are stalled waiting for available IO "
+"resources, measured in microseconds"
+msgstr ""
+"Laiks mikrosekundēs, kad visi uzdevumi ir apturēti, gaidot pieejamus IO "
+"resursus"

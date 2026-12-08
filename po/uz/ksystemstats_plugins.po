@@ -1,0 +1,1479 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ksystemstats_plugins\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-07 14:19+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: cpu/cpu.cpp:28 disks/disks.cpp:77 disks/disks.cpp:78 gpu/GpuDevice.cpp:22
+#: power/power.cpp:39
+#, kde-format
+msgctxt "@title"
+msgid "Name"
+msgstr "Nomi"
+
+#: cpu/cpu.cpp:38
+#, kde-format
+msgctxt "@title"
+msgid "Total Usage"
+msgstr "Umumiy yuklama"
+
+#: cpu/cpu.cpp:39
+#, kde-format
+msgctxt "@title, Short for 'Total Usage'"
+msgid "Usage"
+msgstr "Foydalaniş"
+
+#: cpu/cpu.cpp:45
+#, kde-format
+msgctxt "@title"
+msgid "System Usage"
+msgstr "Tizim yuklamasi"
+
+#: cpu/cpu.cpp:46
+#, kde-format
+msgctxt "@title, Short for 'System Usage'"
+msgid "System"
+msgstr "Tizim"
+
+#: cpu/cpu.cpp:46
+#, kde-format
+msgctxt "@title, Short for '%1 System Usage'"
+msgid "%1 System"
+msgstr "%1 tizim"
+
+#: cpu/cpu.cpp:52
+#, kde-format
+msgctxt "@title"
+msgid "User Usage"
+msgstr "Foydalanuvçi yuklamasi"
+
+#: cpu/cpu.cpp:53
+#, kde-format
+msgctxt "@title, Short for 'User Usage'"
+msgid "User"
+msgstr "Foydalanuvçi"
+
+#: cpu/cpu.cpp:53
+#, kde-format
+msgctxt "@title, Short for '%1 User Usage'"
+msgid "%1 User"
+msgstr "%1 foydalanuvçi"
+
+#: cpu/cpu.cpp:59
+#, kde-format
+msgctxt "@title"
+msgid "Wait Usage"
+msgstr "Kutiş yuklamasi"
+
+#: cpu/cpu.cpp:60
+#, kde-format
+msgctxt "@title, Short for 'Wait Load'"
+msgid "Wait"
+msgstr "Kutiş"
+
+#: cpu/cpu.cpp:60
+#, kde-format
+msgctxt "@title, Short for '%1 Wait Load'"
+msgid "%1 Wait"
+msgstr "%1 kutiş"
+
+#: cpu/cpu.cpp:85
+#, kde-format
+msgctxt "@title"
+msgid "Current Frequency"
+msgstr "Joriy çastota"
+
+#: cpu/cpu.cpp:87
+#, kde-format
+msgctxt "@info"
+msgid "Current frequency of the CPU"
+msgstr "Protsessorning joriy çastotasi"
+
+#: cpu/cpu.cpp:92
+#, kde-format
+msgctxt "@title"
+msgid "Current Temperature"
+msgstr "Joriy harorat"
+
+#: cpu/cpu.cpp:100
+#, kde-format
+msgctxt "@title"
+msgid "All"
+msgstr "Hammasi"
+
+#: cpu/cpu.cpp:120
+#, kde-format
+msgctxt "@title"
+msgid "Maximum CPU Frequency"
+msgstr "Maksimal protsessor çastotasi"
+
+#: cpu/cpu.cpp:121
+#, kde-format
+msgctxt "@title, Short for 'Maximum CPU Frequency'"
+msgid "Max Frequency"
+msgstr "Maks. çastota"
+
+#: cpu/cpu.cpp:122
+#, kde-format
+msgctxt "@info"
+msgid "Current maximum frequency between all CPUs"
+msgstr "Barça protsessorlar orasidagi joriy maksimal çastota"
+
+#: cpu/cpu.cpp:127
+#, kde-format
+msgctxt "@title"
+msgid "Minimum CPU Frequency"
+msgstr "Minimal protsessor çastotasi"
+
+#: cpu/cpu.cpp:128
+#, kde-format
+msgctxt "@title, Short for 'Minimum CPU Frequency'"
+msgid "Min Frequency"
+msgstr "Min. çastota"
+
+#: cpu/cpu.cpp:129
+#, kde-format
+msgctxt "@info"
+msgid "Current minimum frequency between all CPUs"
+msgstr "Barça protsessorlar orasidagi joriy minimal çastota"
+
+#: cpu/cpu.cpp:134
+#, kde-format
+msgctxt "@title"
+msgid "Average CPU Frequency"
+msgstr "Örtaça protsessor çastotasi"
+
+#: cpu/cpu.cpp:135
+#, kde-format
+msgctxt "@title, Short for 'Average CPU Frequency'"
+msgid "Average Frequency"
+msgstr "Örtaça çastota"
+
+#: cpu/cpu.cpp:136
+#, kde-format
+msgctxt "@info"
+msgid "Current average frequency between all CPUs"
+msgstr "Barça protsessorlar orasidagi joriy örtaça çastota"
+
+#: cpu/cpu.cpp:141
+#, kde-format
+msgctxt "@title"
+msgid "Maximum CPU Temperature"
+msgstr "Maksimal protsessor harorati"
+
+#: cpu/cpu.cpp:142
+#, kde-format
+msgctxt "@title, Short for 'Maximum CPU Temperature'"
+msgid "Max Temperature"
+msgstr "Maks. harorat"
+
+#: cpu/cpu.cpp:148
+#, kde-format
+msgctxt "@title"
+msgid "Minimum CPU Temperature"
+msgstr "Minimal protsessor harorati"
+
+#: cpu/cpu.cpp:149
+#, kde-format
+msgctxt "@title, Short for 'Minimum CPU Temperature'"
+msgid "Min Temperature"
+msgstr "Min. harorat"
+
+#: cpu/cpu.cpp:155
+#, kde-format
+msgctxt "@title"
+msgid "Average CPU Temperature"
+msgstr "Örtaça protsessor harorati"
+
+#: cpu/cpu.cpp:156
+#, kde-format
+msgctxt "@title, Short for 'Average CPU Temperature'"
+msgid "Average Temperature"
+msgstr "Örtaça harorat"
+
+#: cpu/cpu.cpp:172
+#, kde-format
+msgctxt "@title"
+msgid "Number of CPUs"
+msgstr "Protsessorlar soni"
+
+#: cpu/cpu.cpp:173
+#, kde-format
+msgctxt "@title, Short fort 'Number of CPUs'"
+msgid "CPUs"
+msgstr "Protsessorlar"
+
+#: cpu/cpu.cpp:174
+#, kde-format
+msgctxt "@info"
+msgid "Number of physical CPUs installed in the system"
+msgstr "Tizimga örnatilgan jismoniy protsessorlar soni"
+
+#: cpu/cpu.cpp:176
+#, kde-format
+msgctxt "@title"
+msgid "Number of Logical Cores"
+msgstr "Mantiqiy yadrolar soni"
+
+#: cpu/cpu.cpp:177
+#, kde-format
+msgctxt "@title, Short for 'Number of Logical Cores'"
+msgid "Logical Cores"
+msgstr "Mantiqiy yadrolar"
+
+#: cpu/cpu.cpp:178
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Number of logical CPU cores across all physical CPUs, counting each hardware "
+"thread"
+msgstr ""
+"Barça jismoniy protsessorlardagi mantiqiy yadrolar soni (har bir apparat "
+"oqimini hisoblaganda)"
+
+#: cpu/cpu.cpp:180
+#, kde-format
+msgctxt "@title"
+msgid "Number of Physical Cores"
+msgstr "Jismoniy yadrolar soni"
+
+#: cpu/cpu.cpp:181
+#, kde-format
+msgctxt "@title, Short for 'Number of Physical Cores'"
+msgid "Physical Cores"
+msgstr "Jismoniy yadrolar"
+
+#: cpu/cpu.cpp:182
+#, kde-format
+msgctxt "@info"
+msgid "Number of physical CPU cores across all physical CPUs"
+msgstr "Barça jismoniy protsessorlardagi jismoniy yadrolar soni"
+
+#: cpu/cpuplugin.cpp:19
+#, kde-format
+msgid "CPUs"
+msgstr "Protsessorlar"
+
+#: cpu/freebsdcpuplugin.cpp:159
+#, kde-format
+msgctxt "@title"
+msgid "CPU %1"
+msgstr "CPU %1"
+
+#: cpu/linuxcpuplugin.cpp:42 cpu/linuxcpuplugin.cpp:56
+#, kde-format
+msgctxt "@title"
+msgid "Core %1"
+msgstr "%1-yadro"
+
+#: cpu/linuxcpuplugin.cpp:66
+#, kde-format
+msgctxt "@title"
+msgid "CPU %1 Core %2"
+msgstr "Protsessor %1 Yadro %2"
+
+#: cpu/loadaverages.cpp:13
+#, kde-format
+msgctxt "@title"
+msgid "Load Averages"
+msgstr "Örtaça yuklamalar"
+
+#: cpu/loadaverages.cpp:14
+#, kde-format
+msgctxt "@title"
+msgid "Load average (1 minute)"
+msgstr "Örtaça yuklama (1 daqiqa)"
+
+#: cpu/loadaverages.cpp:15
+#, kde-format
+msgctxt "@title"
+msgid "Load average (5 minutes)"
+msgstr "Örtaça yuklama (5 daqiqa)"
+
+#: cpu/loadaverages.cpp:16
+#, kde-format
+msgctxt "@title"
+msgid "Load average (15 minute)"
+msgstr "Örtaça yuklama (15 daqiqa)"
+
+#: cpu/loadaverages.cpp:18
+#, kde-format
+msgctxt "@title,  Short for 'Load average (1 minute)"
+msgid "Load average (1m)"
+msgstr "Örtaça yuklama (1d)"
+
+#: cpu/loadaverages.cpp:19
+#, kde-format
+msgctxt "@title,  Short for 'Load average (5 minutes)"
+msgid "Load average (5m)"
+msgstr "Örtaça yuklama (5d)"
+
+#: cpu/loadaverages.cpp:20
+#, kde-format
+msgctxt "@title,  Short for 'Load average (15 minutes)"
+msgid "Load average (15m)"
+msgstr "Örtaça yuklama (15d)"
+
+#: cpu/loadaverages.cpp:22
+#, kde-format
+msgctxt "@info"
+msgid "Number of jobs in the run queue averaged over 1 minute"
+msgstr "1 daqiqa davomida bajariliş navbatidagi vazifalarning örtaça soni"
+
+#: cpu/loadaverages.cpp:23
+#, kde-format
+msgctxt "@info"
+msgid "Number of jobs in the run queue averaged over 5 minutes"
+msgstr "5 daqiqa davomida bajariliş navbatidagi vazifalarning örtaça soni"
+
+#: cpu/loadaverages.cpp:24
+#, kde-format
+msgctxt "@info"
+msgid "Number of jobs in the run queue averaged over 15 minutes"
+msgstr "15 daqiqa davomida bajariliş navbatidagi vazifalarning örtaça soni"
+
+#: disks/disks.cpp:81 disks/disks.cpp:287
+#, kde-format
+msgctxt "@title"
+msgid "Total Space"
+msgstr "Jami joy"
+
+#: disks/disks.cpp:83 disks/disks.cpp:288
+#, kde-format
+msgctxt "@title Short for 'Total Space'"
+msgid "Total"
+msgstr "Jami"
+
+#: disks/disks.cpp:87 disks/disks.cpp:310
+#, kde-format
+msgctxt "@title"
+msgid "Read Rate"
+msgstr "Öqiş tezligi"
+
+#: disks/disks.cpp:89 disks/disks.cpp:311
+#, kde-format
+msgctxt "@title Short for 'Read Rate'"
+msgid "Read"
+msgstr "Öqiş"
+
+#: disks/disks.cpp:93 disks/disks.cpp:317
+#, kde-format
+msgctxt "@title"
+msgid "Write Rate"
+msgstr "Yoziş tezligi"
+
+#: disks/disks.cpp:95 disks/disks.cpp:318
+#, kde-format
+msgctxt "@title Short for 'Write Rate'"
+msgid "Write"
+msgstr "Yoziş"
+
+#: disks/disks.cpp:100 disks/disks.cpp:302
+#, kde-format
+msgctxt "@title"
+msgid "Used Space"
+msgstr "Band joy"
+
+#: disks/disks.cpp:102 disks/disks.cpp:303
+#, kde-format
+msgctxt "@title Short for 'Used Space'"
+msgid "Used"
+msgstr "Işlatilgan"
+
+#: disks/disks.cpp:107 disks/disks.cpp:294
+#, kde-format
+msgctxt "@title"
+msgid "Free Space"
+msgstr "Böş joy"
+
+#: disks/disks.cpp:109 disks/disks.cpp:295
+#, kde-format
+msgctxt "@title Short for 'Free Space'"
+msgid "Free"
+msgstr "Böş"
+
+#: disks/disks.cpp:114 disks/disks.cpp:328
+#, kde-format
+msgctxt "@title"
+msgid "Percentage Used"
+msgstr "Bandlik foizi"
+
+#: disks/disks.cpp:118 disks/disks.cpp:324
+#, kde-format
+msgctxt "@title"
+msgid "Percentage Free"
+msgstr "Böş joy foizi"
+
+#: disks/disks.cpp:165
+#, kde-format
+msgid "Disks"
+msgstr "Disklar"
+
+#: disks/disks.cpp:272
+#, kde-format
+msgctxt "@title"
+msgid "All Disks"
+msgstr "Barça disklar"
+
+#: disks/disks.cpp:325
+#, kde-format
+msgctxt "@title, Short for `Percentage Free"
+msgid "Free"
+msgstr "Böş"
+
+#: disks/disks.cpp:329
+#, kde-format
+msgctxt "@title, Short for `Percentage Used"
+msgid "Used"
+msgstr "Işlatilgan"
+
+#: gpu/AllGpus.cpp:14
+#, kde-format
+msgctxt "@title"
+msgid "All GPUs"
+msgstr "Barça GPU lar"
+
+#: gpu/AllGpus.cpp:16
+#, kde-format
+msgctxt "@title"
+msgid "All GPUs Usage"
+msgstr "Barça GPU lar yuklamasi"
+
+#: gpu/AllGpus.cpp:17
+#, kde-format
+msgctxt "@title Short for 'All GPUs Usage'"
+msgid "Usage"
+msgstr "Foydalaniş"
+
+#: gpu/AllGpus.cpp:26
+#, kde-format
+msgctxt "@title"
+msgid "All GPUs Total Memory"
+msgstr "Barça GPU lar jami xotirasi"
+
+#: gpu/AllGpus.cpp:27
+#, kde-format
+msgctxt "@title Short for 'All GPUs Total Memory'"
+msgid "Total"
+msgstr "Jami"
+
+#: gpu/AllGpus.cpp:31
+#, kde-format
+msgctxt "@title"
+msgid "All GPUs Used Memory"
+msgstr "Barça GPU lar band xotirasi"
+
+#: gpu/AllGpus.cpp:32
+#, kde-format
+msgctxt "@title Short for 'All GPUs Used Memory'"
+msgid "Used"
+msgstr "Işlatilgan"
+
+#: gpu/AllGpus.cpp:37
+#, kde-format
+msgctxt "@title"
+msgid "All GPUs Used Memory Percentage"
+msgstr "Barça GPU lar band xotirasi foizi"
+
+#: gpu/GpuDevice.cpp:26
+#, kde-format
+msgctxt "@title"
+msgid "Usage"
+msgstr "Foydalaniş"
+
+#: gpu/GpuDevice.cpp:32
+#, kde-format
+msgctxt "@title"
+msgid "Total Video Memory"
+msgstr "Jami video xotira"
+
+#: gpu/GpuDevice.cpp:34
+#, kde-format
+msgctxt "@title Short for Total Video Memory"
+msgid "Total"
+msgstr "Jami"
+
+#: gpu/GpuDevice.cpp:37
+#, kde-format
+msgctxt "@title"
+msgid "Video Memory Used"
+msgstr "Band video xotira"
+
+#: gpu/GpuDevice.cpp:39
+#, kde-format
+msgctxt "@title Short for Video Memory Used"
+msgid "Used"
+msgstr "Işlatilgan"
+
+#: gpu/GpuDevice.cpp:42
+#, kde-format
+msgctxt "@title"
+msgid "Video Memory Used Percentage"
+msgstr "Band video xotira foizi"
+
+#: gpu/GpuDevice.cpp:47
+#, kde-format
+msgctxt "@title"
+msgid "Frequency"
+msgstr "Çastota"
+
+#: gpu/GpuDevice.cpp:51
+#, kde-format
+msgctxt "@title"
+msgid "Memory Frequency"
+msgstr "Xotira çastotasi"
+
+#: gpu/GpuDevice.cpp:55
+#, kde-format
+msgctxt "@title"
+msgid "Temperature"
+msgstr "Harorat"
+
+#: gpu/GpuDevice.cpp:59 power/power.cpp:116
+#, kde-format
+msgctxt "@title"
+msgid "Power"
+msgstr "Quvvat"
+
+#: gpu/GpuPlugin.cpp:32
+#, kde-format
+msgctxt "@title"
+msgid "GPU"
+msgstr "GPU"
+
+#: gpu/LinuxIntelGpu.cpp:40 gpu/LinuxXeGpu.cpp:91
+#, kde-format
+msgctxt "@title"
+msgid "Video Usage"
+msgstr "Video yuklamasi"
+
+#: gpu/LinuxXeGpu.cpp:78
+#, kde-format
+msgctxt "@title"
+msgid "Fan %1"
+msgstr "Ventilyator %1"
+
+#: gpu/LinuxXeGpu.cpp:86
+#, kde-format
+msgctxt "@title"
+msgid "VRAM Temperature"
+msgstr "VRAM harorati"
+
+#: lmsensors/lmsensors.cpp:22
+#, kde-format
+msgid "Hardware Sensors"
+msgstr "Uskuna sensorlari"
+
+#: memory/backend.cpp:17
+#, kde-format
+msgctxt "@title"
+msgid "Physical Memory"
+msgstr "Jismoniy xotira"
+
+#: memory/backend.cpp:18
+#, kde-format
+msgctxt "@title"
+msgid "Swap Memory"
+msgstr "Swap xotirasi"
+
+#: memory/backend.cpp:39
+#, kde-format
+msgctxt "@title"
+msgid "Total Physical Memory"
+msgstr "Jami jismoniy xotira"
+
+#: memory/backend.cpp:40
+#, kde-format
+msgctxt "@title, Short for 'Total Physical Memory'"
+msgid "Total"
+msgstr "Jami"
+
+#: memory/backend.cpp:44
+#, kde-format
+msgctxt "@title"
+msgid "Used Physical Memory"
+msgstr "Band jismoniy xotira"
+
+#: memory/backend.cpp:45
+#, kde-format
+msgctxt "@title, Short for 'Used Physical Memory'"
+msgid "Used"
+msgstr "Işlatilgan"
+
+#: memory/backend.cpp:49
+#, kde-format
+msgctxt "@title"
+msgid "Used Physical Memory Percentage"
+msgstr "Band jismoniy xotira foizi"
+
+#: memory/backend.cpp:53
+#, kde-format
+msgctxt "@title"
+msgid "Free Physical Memory"
+msgstr "Böş jismoniy xotira"
+
+#: memory/backend.cpp:54
+#, kde-format
+msgctxt "@title, Short for 'Free Physical Memory'"
+msgid "Free"
+msgstr "Böş"
+
+#: memory/backend.cpp:58
+#, kde-format
+msgctxt "@title"
+msgid "Free Physical Memory Percentage"
+msgstr "Böş jismoniy xotira foizi"
+
+#: memory/backend.cpp:62
+#, kde-format
+msgctxt "@title"
+msgid "Application Memory"
+msgstr "Ilovalar xotirasi"
+
+#: memory/backend.cpp:63
+#, kde-format
+msgctxt "@title, Short for 'Application Memory'"
+msgid "Application"
+msgstr "Ilova"
+
+#: memory/backend.cpp:67
+#, kde-format
+msgctxt "@title"
+msgid "Application Memory Percentage"
+msgstr "Ilovalar xotirasi foizi"
+
+#: memory/backend.cpp:71
+#, kde-format
+msgctxt "@title"
+msgid "Cache Memory"
+msgstr "Keş xotirasi"
+
+#: memory/backend.cpp:72
+#, kde-format
+msgctxt "@title, Short for 'Cache Memory'"
+msgid "Cache"
+msgstr "Keş"
+
+#: memory/backend.cpp:76
+#, kde-format
+msgctxt "@title"
+msgid "Cache Memory Percentage"
+msgstr "Keş xotirasi foizi"
+
+#: memory/backend.cpp:80
+#, kde-format
+msgctxt "@title"
+msgid "Buffer Memory"
+msgstr "Bufer xotirasi"
+
+#: memory/backend.cpp:81
+#, kde-format
+msgctxt "@title, Short for 'Buffer Memory'"
+msgid "Buffer"
+msgstr "Bufer"
+
+#: memory/backend.cpp:82
+#, kde-format
+msgid "Amount of memory used for caching disk blocks"
+msgstr "Disk bloklarini keşlaş uçun işlatilgan xotira miqdori"
+
+#: memory/backend.cpp:86
+#, kde-format
+msgctxt "@title"
+msgid "Buffer Memory Percentage"
+msgstr "Bufer xotirasi foizi"
+
+#: memory/backend.cpp:90
+#, kde-format
+msgctxt "@title"
+msgid "Total Swap Memory"
+msgstr "Jami Swap xotirasi"
+
+#: memory/backend.cpp:91
+#, kde-format
+msgctxt "@title, Short for 'Total Swap Memory'"
+msgid "Total"
+msgstr "Jami"
+
+#: memory/backend.cpp:95
+#, kde-format
+msgctxt "@title"
+msgid "Used Swap Memory"
+msgstr "Band Swap xotirasi"
+
+#: memory/backend.cpp:96
+#, kde-format
+msgctxt "@title, Short for 'Used Swap Memory'"
+msgid "Used"
+msgstr "Işlatilgan"
+
+#: memory/backend.cpp:100
+#, kde-format
+msgctxt "@title"
+msgid "Used Swap Memory Percentage"
+msgstr "Band Swap xotirasi foizi"
+
+#: memory/backend.cpp:104
+#, kde-format
+msgctxt "@title"
+msgid "Free Swap Memory"
+msgstr "Böş Swap xotirasi"
+
+#: memory/backend.cpp:105
+#, kde-format
+msgctxt "@title, Short for 'Free Swap Memory'"
+msgid "Free"
+msgstr "Böş"
+
+#: memory/backend.cpp:109
+#, kde-format
+msgctxt "@title"
+msgid "Free Swap Memory Percentage"
+msgstr "Böş Swap xotirasi foizi"
+
+#: memory/memory.cpp:24
+#, kde-format
+msgctxt "@title"
+msgid "Memory"
+msgstr "Xotira"
+
+#: network/AllDevicesObject.cpp:16
+#, kde-format
+msgctxt "@title"
+msgid "All Network Devices"
+msgstr "Barça tarmoq qurilmalari"
+
+#: network/AllDevicesObject.cpp:18 network/AllDevicesObject.cpp:28
+#: network/NetworkDevice.cpp:66 network/NetworkDevice.cpp:76
+#, kde-format
+msgctxt "@title"
+msgid "Download Rate"
+msgstr "Yuklab oliş tezligi"
+
+#: network/AllDevicesObject.cpp:19 network/AllDevicesObject.cpp:29
+#: network/NetworkDevice.cpp:67 network/NetworkDevice.cpp:77
+#, kde-format
+msgctxt "@title Short for Download Rate"
+msgid "Download"
+msgstr "Yuklab oliş"
+
+#: network/AllDevicesObject.cpp:23 network/AllDevicesObject.cpp:33
+#: network/NetworkDevice.cpp:71 network/NetworkDevice.cpp:81
+#, kde-format
+msgctxt "@title"
+msgid "Upload Rate"
+msgstr "Yuboriş tezligi"
+
+#: network/AllDevicesObject.cpp:24 network/AllDevicesObject.cpp:34
+#: network/NetworkDevice.cpp:72 network/NetworkDevice.cpp:82
+#, kde-format
+msgctxt "@title Short for Upload Rate"
+msgid "Upload"
+msgstr "Yuboriş"
+
+#: network/AllDevicesObject.cpp:38 network/NetworkDevice.cpp:86
+#, kde-format
+msgctxt "@title"
+msgid "Total Downloaded"
+msgstr "Jami yuklab olingan"
+
+#: network/AllDevicesObject.cpp:39 network/NetworkDevice.cpp:87
+#, kde-format
+msgctxt "@title Short for Total Downloaded"
+msgid "Downloaded"
+msgstr "Yuklab olingan"
+
+#: network/AllDevicesObject.cpp:43 network/NetworkDevice.cpp:91
+#, kde-format
+msgctxt "@title"
+msgid "Total Uploaded"
+msgstr "Jami yuborilgan"
+
+#: network/AllDevicesObject.cpp:44 network/NetworkDevice.cpp:92
+#, kde-format
+msgctxt "@title Short for Total Uploaded"
+msgid "Uploaded"
+msgstr "Yuborilgan"
+
+#: network/NetworkDevice.cpp:15
+#, kde-format
+msgctxt "@title"
+msgid "Network Name"
+msgstr "Tarmoq nomi"
+
+#: network/NetworkDevice.cpp:16
+#, kde-format
+msgctxt "@title Short of Network Name"
+msgid "Name"
+msgstr "Nomi"
+
+#: network/NetworkDevice.cpp:19
+#, kde-format
+msgctxt "@title"
+msgid "Signal Strength"
+msgstr "Signal darajasi"
+
+#: network/NetworkDevice.cpp:20
+#, kde-format
+msgctxt "@title Short of Signal Strength"
+msgid "Signal"
+msgstr "Signal"
+
+#: network/NetworkDevice.cpp:26
+#, kde-format
+msgctxt "@title"
+msgid "IPv4 Address"
+msgstr "IPv4 manzili"
+
+#: network/NetworkDevice.cpp:27
+#, kde-format
+msgctxt "@title Short of IPv4 Address"
+msgid "IPv4"
+msgstr "IPv4"
+
+#: network/NetworkDevice.cpp:30
+#, kde-format
+msgctxt "@title"
+msgid "IPv4 Gateway"
+msgstr "IPv4 şlyuzi"
+
+#: network/NetworkDevice.cpp:31
+#, kde-format
+msgctxt "@title Short of IPv4 Gateway"
+msgid "IPv4 Gateway"
+msgstr "IPv4 şlyuzi"
+
+#: network/NetworkDevice.cpp:34
+#, kde-format
+msgctxt "@title"
+msgid "IPv4 Subnet Mask"
+msgstr "IPv4 tarmoq niqobi"
+
+#: network/NetworkDevice.cpp:35
+#, kde-format
+msgctxt "@title Short of IPv4 Subnet Mask"
+msgid "IPv4 Subnet Mask"
+msgstr "IPv4 tarmoq niqobi"
+
+#: network/NetworkDevice.cpp:38
+#, kde-format
+msgctxt "@title"
+msgid "IPv4 with Prefix Length"
+msgstr "Prefiks uzunligi bilan IPv4"
+
+#: network/NetworkDevice.cpp:39
+#, kde-format
+msgctxt "@title Short of IPv4 Prefix Length"
+msgid "IPv4"
+msgstr "IPv4"
+
+#: network/NetworkDevice.cpp:42
+#, kde-format
+msgctxt "@title"
+msgid "IPv4 DNS"
+msgstr "IPv4 DNS"
+
+#: network/NetworkDevice.cpp:43
+#, kde-format
+msgctxt "@title Short of IPv4 DNS"
+msgid "IPv4 DNS"
+msgstr "IPv4 DNS"
+
+#: network/NetworkDevice.cpp:46
+#, kde-format
+msgctxt "@title"
+msgid "IPv6 Address"
+msgstr "IPv6 manzili"
+
+#: network/NetworkDevice.cpp:47
+#, kde-format
+msgctxt "@title Short of IPv6 Address"
+msgid "IPv6"
+msgstr "IPv6"
+
+#: network/NetworkDevice.cpp:50
+#, kde-format
+msgctxt "@title"
+msgid "IPv6 Gateway"
+msgstr "IPv6 şlyuzi"
+
+#: network/NetworkDevice.cpp:51
+#, kde-format
+msgctxt "@title Short of IPv6 Gateway"
+msgid "IPv6 Gateway"
+msgstr "IPv6 şlyuzi"
+
+#: network/NetworkDevice.cpp:54
+#, kde-format
+msgctxt "@title"
+msgid "IPv6 Subnet Mask"
+msgstr "IPv6 tarmoq niqobi"
+
+#: network/NetworkDevice.cpp:55
+#, kde-format
+msgctxt "@title Short of IPv6 Subnet Mask"
+msgid "IPv6 Subnet Mask"
+msgstr "IPv6 tarmoq niqobi"
+
+#: network/NetworkDevice.cpp:58
+#, kde-format
+msgctxt "@title"
+msgid "IPv6 with Prefix Length"
+msgstr "Prefiks uzunligi bilan IPv6"
+
+#: network/NetworkDevice.cpp:59
+#, kde-format
+msgctxt "@title Short of IPv6 Prefix Length"
+msgid "IPv6"
+msgstr "IPv6"
+
+#: network/NetworkDevice.cpp:62
+#, kde-format
+msgctxt "@title"
+msgid "IPv6 DNS"
+msgstr "IPv6 DNS"
+
+#: network/NetworkDevice.cpp:63
+#, kde-format
+msgctxt "@title Short of IPv6 DNS"
+msgid "IPv6 DNS"
+msgstr "IPv6 DNS"
+
+#: network/NetworkPlugin.cpp:46
+#, kde-format
+msgctxt "@title"
+msgid "Network Devices"
+msgstr "Tarmoq qurilmalari"
+
+#: osinfo/osinfo.cpp:110
+#, kde-format
+msgctxt "@title"
+msgid "Operating System"
+msgstr "Operatsion tizim"
+
+#: osinfo/osinfo.cpp:112
+#, kde-format
+msgctxt "@title"
+msgid "Kernel"
+msgstr "Yadro"
+
+#: osinfo/osinfo.cpp:113
+#, kde-format
+msgctxt "@title"
+msgid "Kernel Name"
+msgstr "Yadro nomi"
+
+#: osinfo/osinfo.cpp:114
+#, kde-format
+msgctxt "@title"
+msgid "Kernel Version"
+msgstr "Yadro (Kernel) versiyasi"
+
+#: osinfo/osinfo.cpp:115
+#, kde-format
+msgctxt "@title"
+msgid "Kernel Name and Version"
+msgstr "Yadro nomi va versiyasi"
+
+#: osinfo/osinfo.cpp:116
+#, kde-format
+msgctxt "@title Kernel Name and Version"
+msgid "Kernel"
+msgstr "Yadro"
+
+#: osinfo/osinfo.cpp:118
+#, kde-format
+msgctxt "@title"
+msgid "System"
+msgstr "Tizim"
+
+#: osinfo/osinfo.cpp:119
+#, kde-format
+msgctxt "@title"
+msgid "Hostname"
+msgstr "Kompyuter nomi (Hostname)"
+
+#: osinfo/osinfo.cpp:120
+#, kde-format
+msgctxt "@title"
+msgid "Operating System Name"
+msgstr "Operatsion tizim nomi"
+
+#: osinfo/osinfo.cpp:121
+#, kde-format
+msgctxt "@title"
+msgid "Operating System Version"
+msgstr "Operatsion tizim versiyasi"
+
+#: osinfo/osinfo.cpp:122
+#, kde-format
+msgctxt "@title"
+msgid "Operating System Name and Version"
+msgstr "Operatsion tizim nomi va versiyasi"
+
+#: osinfo/osinfo.cpp:123
+#, kde-format
+msgctxt "@title Operating System Name and Version"
+msgid "OS"
+msgstr "OT"
+
+#: osinfo/osinfo.cpp:124
+#, kde-format
+msgctxt "@title"
+msgid "Operating System Logo"
+msgstr "Operatsion tizim logotipi"
+
+#: osinfo/osinfo.cpp:125
+#, kde-format
+msgctxt "@title"
+msgid "Operating System URL"
+msgstr "Operatsion tizim URL manzili"
+
+#: osinfo/osinfo.cpp:126
+#, kde-format
+msgctxt "@title"
+msgid "Uptime"
+msgstr "Işlaş vaqti"
+
+#: osinfo/osinfo.cpp:129
+#, kde-format
+msgctxt "@title"
+msgid "KDE Plasma"
+msgstr "KDE Plasma"
+
+#: osinfo/osinfo.cpp:130
+#, kde-format
+msgctxt "@title"
+msgid "Qt Version"
+msgstr "Qt versiyasi"
+
+#: osinfo/osinfo.cpp:131
+#, kde-format
+msgctxt "@title"
+msgid "KDE Frameworks Version"
+msgstr "KDE Frameworks versiyasi"
+
+#: osinfo/osinfo.cpp:132
+#, kde-format
+msgctxt "@title"
+msgid "KDE Plasma Version"
+msgstr "KDE Plasma versiyasi"
+
+#: osinfo/osinfo.cpp:133
+#, kde-format
+msgctxt "@title"
+msgid "Window System"
+msgstr "Oyna tizimi"
+
+#: osinfo/osinfo.cpp:175
+#, kde-format
+msgctxt "@info"
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: power/power.cpp:44 power/power.cpp:45
+#, kde-format
+msgctxt "@title"
+msgid "Design Capacity"
+msgstr "Loyihaviy siğim"
+
+#: power/power.cpp:47
+#, kde-format
+msgid "Amount of energy that the Battery was designed to hold"
+msgstr "Batareya saqlaşga möljallangan energiya miqdori"
+
+#: power/power.cpp:53 power/power.cpp:54 power/power.cpp:72
+#, kde-format
+msgctxt "@title"
+msgid "Current Capacity"
+msgstr "Joriy siğim"
+
+#: power/power.cpp:56
+#, kde-format
+msgid "Amount of energy that the battery can currently hold"
+msgstr "Batareya hozirda saqlay oladigan energiya miqdori"
+
+#: power/power.cpp:62 power/power.cpp:63
+#, kde-format
+msgctxt "@title"
+msgid "Health"
+msgstr "Salomatlik"
+
+#: power/power.cpp:65
+#, kde-format
+msgid "Percentage of the design capacity that the battery can hold"
+msgstr "Batareya saqlay oladigan loyihaviy siğim foizi"
+
+#: power/power.cpp:71
+#, kde-format
+msgctxt "@title"
+msgid "Charge"
+msgstr "Zaryad"
+
+#: power/power.cpp:74
+#, kde-format
+msgid "Amount of energy that the battery is currently holding"
+msgstr "Batareyada hozir mavjud bölgan energiya miqdori"
+
+#: power/power.cpp:80 power/power.cpp:81
+#, kde-format
+msgctxt "@title"
+msgid "Charge Percentage"
+msgstr "Quvvat foizi"
+
+#: power/power.cpp:83
+#, kde-format
+msgid ""
+"Percentage of the current capacity that the battery is currently holding"
+msgstr "Batareyadagi joriy siğimning foiz miqdori"
+
+#: power/power.cpp:90
+#, kde-format
+msgctxt "@title"
+msgid "Charging Rate"
+msgstr "Zaryadlaniş tezligi"
+
+#: power/power.cpp:91
+#, kde-format
+msgctxt "@title"
+msgid "Charging  Rate"
+msgstr "Zaryadlaniş tezligi"
+
+#: power/power.cpp:93
+#, kde-format
+msgid ""
+"Power that the battery is being charged with (positive) or discharged "
+"(negative)"
+msgstr "Batareya zaryadlanayotgan (musbat) yoki sarflanayotgan (manfiy) quvvat"
+
+#: pressure/pressure.cpp:134
+#, kde-format
+msgctxt "@title"
+msgid "Pressure"
+msgstr "Bosim"
+
+#: pressure/pressure.cpp:136
+#, kde-format
+msgctxt "@title"
+msgid "Memory Pressure"
+msgstr "Xotira bosimi"
+
+#: pressure/pressure.cpp:137 pressure/pressure.cpp:165
+#: pressure/pressure.cpp:195
+#, kde-format
+msgctxt "@title"
+msgid "Some (10 second average)"
+msgstr "Qisman (10 soniyalik örtaça)"
+
+#: pressure/pressure.cpp:138
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"memory resources, averaged over 10 seconds"
+msgstr ""
+"Kamida bitta vazifa xotira resurslarini kutib töxtab qolgan vaqt foizi (10 "
+"soniya örtaça)"
+
+#: pressure/pressure.cpp:140 pressure/pressure.cpp:168
+#: pressure/pressure.cpp:198
+#, kde-format
+msgctxt "@title"
+msgid "Some (1 minute average)"
+msgstr "Qisman (1 daqiqalik örtaça)"
+
+#: pressure/pressure.cpp:141
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"memory resources, averaged over 1 minutes"
+msgstr ""
+"Kamida bitta vazifa xotira resurslarini kutib töxtab qolgan vaqt foizi (1 "
+"daqiqa örtaça)"
+
+#: pressure/pressure.cpp:143 pressure/pressure.cpp:171
+#: pressure/pressure.cpp:201
+#, kde-format
+msgctxt "@title"
+msgid "Some (5 minute average)"
+msgstr "Qisman (5 daqiqalik örtaça)"
+
+#: pressure/pressure.cpp:144
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"memory resources, averaged over 5 minutes"
+msgstr ""
+"Kamida bitta vazifa xotira resurslarini kutib töxtab qolgan vaqt foizi (5 "
+"daqiqa örtaça)"
+
+#: pressure/pressure.cpp:146 pressure/pressure.cpp:174
+#: pressure/pressure.cpp:204
+#, kde-format
+msgctxt "@title"
+msgid "Total Some Stall Time"
+msgstr "Jami qisman kutiş vaqti"
+
+#: pressure/pressure.cpp:147
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Amount of time that at least one task is stalled waiting for available "
+"memory resources, measured in microseconds"
+msgstr ""
+"Kamida bitta vazifa xotira resurslarini kutib töxtab qolgan vaqt "
+"(mikrosoniyalarda)"
+
+#: pressure/pressure.cpp:150 pressure/pressure.cpp:179
+#: pressure/pressure.cpp:209
+#, kde-format
+msgctxt "@title"
+msgid "Full (10 second average)"
+msgstr "Töliq (10 soniyalik örtaça)"
+
+#: pressure/pressure.cpp:151
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"CPU resources, averaged over 10 seconds"
+msgstr ""
+"Kamida bitta vazifa protsessor resurslarini kutib töxtab qolgan vaqt foizi "
+"(10 soniya örtaça)"
+
+#: pressure/pressure.cpp:153 pressure/pressure.cpp:182
+#: pressure/pressure.cpp:212
+#, kde-format
+msgctxt "@title"
+msgid "Full (1 minute average)"
+msgstr "Töliq (1 daqiqalik örtaça)"
+
+#: pressure/pressure.cpp:154
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"CPU resources, averaged over 1 minutes"
+msgstr ""
+"Kamida bitta vazifa protsessor resurslarini kutib töxtab qolgan vaqt foizi "
+"(1 daqiqa örtaça)"
+
+#: pressure/pressure.cpp:156 pressure/pressure.cpp:185
+#: pressure/pressure.cpp:215
+#, kde-format
+msgctxt "@title"
+msgid "Full (5 minute average)"
+msgstr "Töliq (5 daqiqalik örtaça)"
+
+#: pressure/pressure.cpp:157
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"CPU resources, averaged over 5 minutes"
+msgstr ""
+"Kamida bitta vazifa protsessor resurslarini kutib töxtab qolgan vaqt foizi "
+"(5 daqiqa örtaça)"
+
+#: pressure/pressure.cpp:159 pressure/pressure.cpp:188
+#: pressure/pressure.cpp:218
+#, kde-format
+msgctxt "@title"
+msgid "Total Full Stall Time"
+msgstr "Jami töliq kutiş vaqti"
+
+#: pressure/pressure.cpp:160
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Amount of time that at least one task is stalled waiting for available CPU "
+"resources, measured in microseconds"
+msgstr ""
+"Kamida bitta vazifa protsessor resurslarini kutib töxtab qolgan vaqt "
+"(mikrosoniyalarda)"
+
+#: pressure/pressure.cpp:163
+#, kde-format
+msgctxt "@title"
+msgid "CPU Pressure"
+msgstr "Protsessor bosimi"
+
+#: pressure/pressure.cpp:166
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"IO resources, averaged over 10 seconds"
+msgstr ""
+"Kamida bitta vazifa kiritiş-çiqariş (IO) resurslarini kutib töxtab qolgan "
+"vaqt foizi (10 soniya örtaça)"
+
+#: pressure/pressure.cpp:169
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"IO resources, averaged over 1 minutes"
+msgstr ""
+"Kamida bitta vazifa kiritiş-çiqariş (IO) resurslarini kutib töxtab qolgan "
+"vaqt foizi (1 daqiqa örtaça)"
+
+#: pressure/pressure.cpp:172
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that at least one task is stalled waiting for available "
+"IO resources, averaged over 5 minutes"
+msgstr ""
+"Kamida bitta vazifa kiritiş-çiqariş (IO) resurslarini kutib töxtab qolgan "
+"vaqt foizi (5 daqiqa örtaça)"
+
+#: pressure/pressure.cpp:175
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Amount of time that at least one task is stalled waiting for available IO "
+"resources, measured in microseconds"
+msgstr ""
+"Kamida bitta vazifa kiritiş-çiqariş (IO) resurslarini kutib töxtab qolgan "
+"vaqt (mikrosoniyalarda)"
+
+#: pressure/pressure.cpp:180
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available memory "
+"resources, averaged over 10 seconds"
+msgstr ""
+"Barça vazifalar xotira resurslarini kutib töxtab qolgan vaqt foizi (10 "
+"soniya örtaça)"
+
+#: pressure/pressure.cpp:183
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available memory "
+"resources, averaged over 1 minutes"
+msgstr ""
+"Barça vazifalar xotira resurslarini kutib töxtab qolgan vaqt foizi (1 daqiqa "
+"örtaça)"
+
+#: pressure/pressure.cpp:186
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available memory "
+"resources, averaged over 5 minutes"
+msgstr ""
+"Barça vazifalar xotira resurslarini kutib töxtab qolgan vaqt foizi (5 daqiqa "
+"örtaça)"
+
+#: pressure/pressure.cpp:189
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Amount of time that all tasks are stalled waiting for available memory "
+"resources, measured in microseconds"
+msgstr ""
+"Barça vazifalar xotira resurslarini kutib töxtab qolgan vaqt "
+"(mikrosoniyalarda)"
+
+#: pressure/pressure.cpp:193
+#, kde-format
+msgctxt "@title"
+msgid "IO Pressure"
+msgstr "IO bosimi"
+
+#: pressure/pressure.cpp:196
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available CPU "
+"resources, averaged over 10 seconds"
+msgstr ""
+"Barça vazifalar protsessor resurslarini kutib töxtab qolgan vaqt foizi (10 "
+"soniya örtaça)"
+
+#: pressure/pressure.cpp:199
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available CPU "
+"resources, averaged over 1 minutes"
+msgstr ""
+"Barça vazifalar protsessor resurslarini kutib töxtab qolgan vaqt foizi (1 "
+"daqiqa örtaça)"
+
+#: pressure/pressure.cpp:202
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available CPU "
+"resources, averaged over 5 minutes"
+msgstr ""
+"Barça vazifalar protsessor resurslarini kutib töxtab qolgan vaqt foizi (5 "
+"daqiqa örtaça)"
+
+#: pressure/pressure.cpp:205
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Amount of time that all tasks are stalled waiting for available CPU "
+"resources, measured in microseconds"
+msgstr ""
+"Barça vazifalar protsessor resurslarini kutib töxtab qolgan vaqt "
+"(mikrosoniyalarda)"
+
+#: pressure/pressure.cpp:210
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available IO "
+"resources, averaged over 10 seconds"
+msgstr ""
+"Barça vazifalar kiritiş-çiqariş (IO) resurslarini kutib töxtab qolgan vaqt "
+"foizi (10 soniya örtaça)"
+
+#: pressure/pressure.cpp:213
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available IO "
+"resources, averaged over 1 minutes"
+msgstr ""
+"Barça vazifalar kiritiş-çiqariş (IO) resurslarini kutib töxtab qolgan vaqt "
+"foizi (1 daqiqa örtaça)"
+
+#: pressure/pressure.cpp:216
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Percentage of time that all tasks are stalled waiting for available IO "
+"resources, averaged over 5 minutes"
+msgstr ""
+"Barça vazifalar kiritiş-çiqariş (IO) resurslarini kutib töxtab qolgan vaqt "
+"foizi (5 daqiqa örtaça)"
+
+#: pressure/pressure.cpp:219
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Amount of time that all tasks are stalled waiting for available IO "
+"resources, measured in microseconds"
+msgstr ""
+"Barça vazifalar kiritiş-çiqariş (IO) resurslarini kutib töxtab qolgan vaqt "
+"(mikrosoniyalarda)"
