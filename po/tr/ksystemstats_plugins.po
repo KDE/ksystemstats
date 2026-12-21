@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: ksystemstats\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-06 00:46+0000\n"
-"PO-Revision-Date: 2026-11-19 19:11+0300\n"
+"PO-Revision-Date: 2026-12-20 13:28+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: cpu/cpu.cpp:28 disks/disks.cpp:77 disks/disks.cpp:78 gpu/GpuDevice.cpp:22
 #: power/power.cpp:39
@@ -655,7 +655,7 @@ msgstr "Ön Belleği Yüzdesi"
 #, kde-format
 msgctxt "@title"
 msgid "Buffer Memory"
-msgstr "Arabellek Belleği"
+msgstr "Ara Bellek"
 
 #: memory/backend.cpp:81
 #, kde-format
@@ -672,7 +672,7 @@ msgstr "Disk bloklarını ön belleğe almak için kullanılan bellek miktarı"
 #, kde-format
 msgctxt "@title"
 msgid "Buffer Memory Percentage"
-msgstr "Arabellek Belleği Yüzdesi"
+msgstr "Ara Bellek Yüzdesi"
 
 #: memory/backend.cpp:90
 #, kde-format
