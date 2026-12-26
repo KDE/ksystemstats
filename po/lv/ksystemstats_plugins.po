@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: ksystemstats\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-07 14:19+0000\n"
-"PO-Revision-Date: 2026-12-02 21:46+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -642,19 +642,19 @@ msgstr "Brīvā fiziskā atmiņa procentos"
 #, kde-format
 msgctxt "@title"
 msgid "Application Memory"
-msgstr "Programmu atmiņa"
+msgstr "Lietotņu atmiņa"
 
 #: memory/backend.cpp:63
 #, kde-format
 msgctxt "@title, Short for 'Application Memory'"
 msgid "Application"
-msgstr "Programmas"
+msgstr "Lietotņu"
 
 #: memory/backend.cpp:67
 #, kde-format
 msgctxt "@title"
 msgid "Application Memory Percentage"
-msgstr "Programmu atmiņa procentos"
+msgstr "Lietotņu atmiņa procentos"
 
 #: memory/backend.cpp:71
 #, kde-format
@@ -873,7 +873,7 @@ msgstr "IPv4 apakštīkla maska"
 #, kde-format
 msgctxt "@title"
 msgid "IPv4 with Prefix Length"
-msgstr "IPv4 ar priedēkļa garumu"
+msgstr "IPv4 ar prefiksa garumu"
 
 #: network/NetworkDevice.cpp:39
 #, kde-format
@@ -933,7 +933,7 @@ msgstr "IPv6 apakštīkla maska"
 #, kde-format
 msgctxt "@title"
 msgid "IPv6 with Prefix Length"
-msgstr "IPv6 ar priedēkļa garumu"
+msgstr "IPv6 ar prefiksa garumu"
 
 #: network/NetworkDevice.cpp:59
 #, kde-format
